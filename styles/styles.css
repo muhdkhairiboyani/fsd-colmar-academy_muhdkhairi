@@ -27,8 +27,9 @@ a {
 /*  */
 .container {
     display: grid;
-    grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end]; /* Container: Start to Center to End */
-grid-template-rows: repeat(6, min-content);
+    grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end];
+    /* Container: Start to Center to End */
+    grid-template-rows: repeat(6, min-content);
 }
 
 /* TODO */
@@ -39,21 +40,24 @@ grid-template-rows: repeat(6, min-content);
 /* Set up the navbar for the desktop */
 nav {
     display: flex;
-    grid-column: full-start / full-end; /* IMPARTANT: nav bar uses 1 fr of the screen */
+    grid-column: full-start / full-end;
+    /* IMPORTANT: nav bar uses 1 fr of the screen */
     justify-content: space-between;
-    height: 4rem; /* 64px/16px = 4rem*/
-
+    height: 4rem;
+    /* 64px/16px = 4rem*/
 }
 
 /* Set up logo styles */
 .logo {
-    margin-left: 1.5rem; /* 24px/16px = 1.5rem */
-    height: 2.5rem; /* 40px/16px = 2.5rem */
+    margin-left: 1.5rem;
+    /* 24px/16px = 1.5rem */
+    height: 2.5rem;
+    /* 40px/16px = 2.5rem */
     align-items: center;
 }
 
 .logoname {
-    text-transform: uppercase;align
+    text-transform: uppercase;
 }
 
 .logoname-bold {
@@ -67,34 +71,206 @@ nav {
 }
 
 /* DECENDENT SELECTOR Set up navigation links' styles */
-nav ul{
+nav ul {
     list-style: none;
     display: flex;
     padding-right: 1.5rem;
     align-items: center;
 }
+
 nav ul li {
-    padding-right: 1rem; /* 16px/16px = 1rem */
+    padding-right: 1rem;
+    /* 16px/16px = 1rem */
 }
 
 nav ul li:last-child {
     padding-right: 1.5rem;
 }
 
-nav > a {
+nav>a {
     display: flex;
     align-items: center;
 }
 
+nav a:hover {
+    color: #3434c6;
+}
+
 /* Set up header area */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #d8d8d8;
+}
+
+.imagecontainer {
+    padding: 2rem 1.5rem 2rem 1.5rem;
+    /* top right bottom left */
+}
+
+header>img {
+    width: 100%;
+    height: auto;
+}
+
+header div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 18rem;
+    padding: 0 1.5rem;
+    color: #4A4A4A;
+}
+
+header div h1 {
+    font-size: xx-large;
+}
+
+header div h2 {
+    font-size: x-large;
+}
+
+header div a {
+    display: block;
+    padding: 0.5rem 0;
+    justify-content: center;
+    background-color: #4A4A4A;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+}
+
 
 
 /* hover effect for call to action link */
-
+header>div>a:hover {
+    color: rgb(255, 255, 255, 0.8);
+    background-color: rgba(2, 99, 255, 0.5);
+}
 
 /* Set up practice section */
+.practice {
+    display: flex;
+    justify-content: flex-start;
+    /* push every item to the left */
+    flex-direction: column;
+    color: #4A4A4A;
+}
+
+.practice>.practice-text {
+    padding: 0 1.5rem 2rem 1.5rem;
+}
+
+.practice>.practice-text h1 {
+    font-size: xx-large;
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
+
+}
+
+.practice>.practice-text p {
+    font-size: medium;
+    font-weight: lighter;
+    line-height: 1.5rem;
+
+}
+
+.practice>.practice-text>p>span {
+    display: block;
+    padding: 2rem 0;
+}
+
+.practice>.imagecontainer>img {
+    max-width: 100%;
+    height: auto;
+}
 
 
+/* This Section sets up the Event Section */
+.events {
+    display: grid;
+    grid-template-rows: repeat(3, min-content);
+    border-left: 1px solid #e7e7e7;
+}
+
+.events .event-block {
+    display: grid;
+    grid-template-columns: 0.35fr 0.65fr;
+    border-top: 1px solid #e7e7e7;
+    border-bottom: 1px solid #e7e7e7;
+    align-items: center;
+}
+
+.events>.event-block>img {
+    max-width: 100%;
+    height: auto;
+    margin: 1rem;
+}
+
+.events>.event-block:first-child>img {
+    margin-top: 2rem;
+}
+
+.events>.event-block:last-child {
+    background-color: #e7e7e7;
+}
+
+.events>.event-block>.event-text>h3 {
+    font-size: medium;
+}
+
+.events>.event-block>.event-text {
+    margin: 2rem;
+}
+
+.events>.event-block>.event-text>p,
+.events>.event-block>.event-text>a {
+    font-size: small;
+    margin: 0.5rem 0;
+    color: #4A4A4A;
+
+}
+
+.events>.event-block>.event-text>a {
+    color: #3434c6;
+}
+
+.events>.event-block>.event-text>p {
+    margin: 0.5rem 0;
+}
+
+/* Start for Footer section */
+footer {
+    grid-column: full-start / full-end;
+    display: flex;
+    flex-direction: row;
+    background-color: #d8d8d8;
+    font-size: smaller;
+    border-top: 1px solid #e7e7e7;
+    justify-content: space-between;
+    padding: 1rem 0 2rem 0;
+    color: #8d8d8d;
+}
+
+footer>p {
+    margin-left: 1.5rem;
+}
+
+footer>ul {
+    display: flex;
+    list-style: none;
+}
+
+footer>ul>li {
+    margin-right: 1rem;
+}
+
+footer>ul>li:last-child {
+    margin-right: 1.5rem;
+}
+
+/* End of Footer section */
 /* Hide events mobile */
 
 
