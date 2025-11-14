@@ -236,6 +236,10 @@ header>div>a:hover {
     color: #3434c6;
 }
 
+.events>.event-block>.event-text>a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
 .events>.event-block>.event-text>p {
     margin: 0.5rem 0;
 }
