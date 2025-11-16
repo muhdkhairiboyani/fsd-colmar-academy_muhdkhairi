@@ -1,4 +1,4 @@
-/* TODO */
+/* TODO - DONE */
 
 /* Reset CSS */
 /* Universal selector (*) targets every element (regardless tag, class, ID) */
@@ -15,6 +15,7 @@ html {
 
 body {
     max-width: 75rem;
+    /* set width of web page */
     font-family: Arial, Helvetica, sans-serif;
     background-color: #fff;
     text-decoration: none;
@@ -22,7 +23,6 @@ body {
     letter-spacing: -.022em;
     line-height: 1.3;
 }
-
 
 /* Font color RESET */
 a {
@@ -50,12 +50,10 @@ nav {
     height: 4rem;
 }
 
-/* Set up logo styles */
+/* LOGO Set up logo styles */
 .logo {
     margin-left: 1.5rem;
-    /* 24px/16px = 1.5rem */
     height: 2.5rem;
-    /* 40px/16px = 2.5rem */
     align-items: center;
 }
 
@@ -73,7 +71,7 @@ nav {
     color: #aaa;
 }
 
-/* DECENDENT SELECTOR Set up navigation links' styles */
+/* NAVIGATION - DECENDENT SELECTOR Set up navigation links' styles */
 nav ul {
     list-style: none;
     display: flex;
@@ -83,7 +81,6 @@ nav ul {
 
 nav ul li {
     padding-right: 1rem;
-    /* 16px/16px = 1rem */
 }
 
 nav ul li:last-child {
@@ -99,7 +96,7 @@ nav a:hover {
     color: #e83c91;
 }
 
-/* Set up header area */
+/* HEADER - Set up header area */
 header {
     display: flex;
     align-items: center;
@@ -109,7 +106,6 @@ header {
 
 .imagecontainer {
     padding: 2rem 1.5rem 2rem 1.5rem;
-    /* top right bottom left */
 }
 
 header>img {
@@ -137,6 +133,7 @@ header div h2 {
     color: #4A4A4A;
 }
 
+/* create a HOVER for <a> Start here: Add transistion*/
 header div a {
     display: block;
     margin: 3rem 0;
@@ -150,18 +147,18 @@ header div a {
     transition: background-color 0.3s ease-in-out, width 0.3s ease-in-out;
 }
 
-
 header>div>a:hover {
     background-color: #ff8fb7;
 }
 
-/* Set up practice section */
+/* end of HOVER <a> */
+
+/* PRACTICE - Set up practice section */
 .practice {
     display: flex;
     justify-content: flex-start;
     /* push every item to the left */
     flex-direction: column;
-
 }
 
 .practice>.practice-text {
@@ -171,7 +168,6 @@ header>div>a:hover {
 .practice>.practice-text h1 {
     font-size: xx-large;
     margin-bottom: 1.5rem;
-
 }
 
 .practice>.practice-text p {
@@ -179,7 +175,6 @@ header>div>a:hover {
     font-weight: lighter;
     line-height: 1.5rem;
     color: #4A4A4A;
-
 }
 
 .practice>.practice-text>p>span {
@@ -193,7 +188,7 @@ header>div>a:hover {
 }
 
 
-/* This Section sets up the Event Section */
+/* EVENT - This Section sets up the Event Section */
 .events {
     display: grid;
     grid-template-rows: repeat(3, min-content);
@@ -226,9 +221,12 @@ header>div>a:hover {
     background-color: #f8f4ec;
 }
 
+/* create HOVER for event-block */
 .events>.event-block:last-child:hover {
     background-color: #ff8fb7;
 }
+
+/* end of HOVER */
 
 .events>.event-block>.event-text>h3 {
     font-size: x-large;
@@ -242,23 +240,25 @@ header>div>a:hover {
 .events>.event-block>.event-text>a {
     font-size: medium;
     margin: 0.5rem 0;
-
 }
 
 .events>.event-block>.event-text>a {
     color: #43334c
 }
 
+/* create HOVER for <a> Read more */
 .events>.event-block>.event-text>a:hover {
     text-decoration: underline;
     text-decoration-thickness: 1px;
 }
 
+/* end of HOVER */
+
 .events>.event-block>.event-text>p {
     margin: 0.5rem 0;
 }
 
-/* Start of Learning section */
+/* LEARNING - Start of Learning section */
 .learning {
     background-color: #f8f4ec;
     grid-column: full-start / full-end;
@@ -283,6 +283,7 @@ header>div>a:hover {
     margin: 0 4.5rem 2rem;
 }
 
+/* create translate + hover for learning-card */
 .learning-card {
     flex-basis: calc(33.333% - 1.25rem);
     min-width: 17.5rem;
@@ -296,6 +297,8 @@ header>div>a:hover {
 .learning-card:hover {
     transform: translateY(-0.3125rem);
 }
+
+/* end of translate + hover */
 
 .learning-image {
     width: 100%;
@@ -317,7 +320,6 @@ header>div>a:hover {
 
 .learning-details {
     padding: 1rem 0 1rem 1rem;
-
 }
 
 .learning-details>h3 {
@@ -344,11 +346,11 @@ header>div>a:hover {
     font-style: lighter;
 }
 
-
-
 /* End of Learning section */
 
-/* Start of THESIS */
+/* THESIS - Start of THESIS */
+
+/* create a 1 row 1 coloumn for title */
 .thesis-container1 {
     grid-column: full-start / full-end;
     padding: 2rem 1, 5rem;
@@ -359,6 +361,7 @@ header>div>a:hover {
     text-align: center;
 }
 
+/* create 2 column of different width */
 .thesis-container2 {
     display: grid;
     grid-template-columns: 0.6fr 0.4fr;
@@ -380,7 +383,6 @@ header>div>a:hover {
 
 .thesis-box>.thesis-media-text {
     padding: 0 1.5rem 2rem 1.5rem;
-
 }
 
 .thesis-box>.thesis-media-text>h1 {
@@ -399,34 +401,36 @@ header>div>a:hover {
 
 
 
-/* ARCHIVE AREA */
+/* ARCHIVE - Start of thesis area */
 .thesis-archive {
     display: grid;
     grid-template-rows: repeat(3, min-content);
-
 }
 
+/* create OVER for thesis-block */
 .thesis-archive .thesis-block {
     display: grid;
     grid-template-columns: 0.35fr 0.65fr;
     margin-left: 1.5rem;
     transition: background-color 0.3s ease-in-out, width 0.3s ease-in-out;
-
 }
 
 .thesis-archive .thesis-block:hover {
     background-color: #ff8fb7;
 }
 
+/* end of HOVER */
+
+/* create hover for first-child - change background-color */
 .thesis-archive .thesis-block:first-child {
     background-color: #f8f4ec;
 }
 
-
 .thesis-archive .thesis-block:first-child:hover {
     background-color: #ff8fb7;
-
 }
+
+/* end of hover */
 
 .thesis-archive>.thesis-block>.thesis-img {
     max-width: 100%;
@@ -446,7 +450,7 @@ header>div>a:hover {
 
 /* End of THESIS */
 
-/* Start for Footer section */
+/* FOOTER - Start for Footer section */
 footer {
     grid-column: full-start / full-end;
     display: flex;
@@ -479,9 +483,7 @@ footer>ul>li:last-child {
 /* End of Footer section */
 
 
-
-
-/* Hide <nav> mobile in Desktop view - !IMPORTANT */
+/* !IMPORTANT - Hide <nav> mobile in Desktop view - !IMPORTANT */
 #nav-mobile,
 .events>.event-block>.event-img-mobile {
     display: none;
@@ -494,7 +496,7 @@ footer>ul>li:last-child {
 /** End of Desktop Section **/
 
 
-/* TODO */
+/* TODO - DONE */
 
 /** Start of Mobile Section **/
 /** *********************** **/
@@ -502,6 +504,7 @@ footer>ul>li:last-child {
 /* if the width of screen is 640px and below (aka 40rem x 16px) */
 @media screen and (max-width: 40rem) {
 
+    /* @media Start of NAV BAR */
     nav,
     .practice {
         display: none;
@@ -515,15 +518,11 @@ footer>ul>li:last-child {
         grid-column: full-start / full-end;
     }
 
-
-
-    /* Menu links styling */
+    /* NAV BAR Menu links styling using SVG + transition*/
     .mobile-menu a img {
         width: 100%;
         height: auto;
     }
-
-
 
     #nav-mobile>a>img {
         filter: invert(0);
@@ -534,7 +533,10 @@ footer>ul>li:last-child {
         transition: filter 0.3s ease;
     }
 
+    /* End of NAV BAR */
 
+
+    /* @media Start of header */
     header {
         display: grid;
         grid-column: full-start / full-end;
@@ -546,7 +548,6 @@ footer>ul>li:last-child {
 
     header>div {
         display: block;
-        /* padding: 1rem 1rem 3rem 1rem; */
         padding: 2rem 2rem 2rem 2rem;
     }
 
@@ -568,9 +569,9 @@ footer>ul>li:last-child {
         margin: 0;
     }
 
+    /* End of header */
 
-
-
+    /* @media Start of events */
     .events {
         display: grid;
         grid-column: full-start / full-end;
@@ -624,27 +625,10 @@ footer>ul>li:last-child {
         border-left: none;
     }
 
+    /* End of events */
 
 
-
-
-    footer {
-        padding: 1rem 0 1rem 0;
-    }
-
-    footer>ul {
-        display: none;
-    }
-
-    .learning-grid {
-        display: flex;
-        flex-direction: column;
-        margin: 0 3rem 4rem 3rem;
-    }
-
-
-
-
+    /* @media Start of learning */
     .learning {
         background-color: #f8f4ec;
     }
@@ -662,9 +646,11 @@ footer>ul>li:last-child {
         display: none;
     }
 
+    /* End of learning */
 
 
 
+    /* @media Start of thesis */
     .thesis-container1 {
         grid-template-columns: auto;
     }
@@ -695,12 +681,25 @@ footer>ul>li:last-child {
         line-height: 1.5rem;
     }
 
+    /* End of thesis */
 
+    /* @media Start of footer */
+    footer {
+        padding: 1rem 0 1rem 0;
+    }
+
+    footer>ul {
+        display: none;
+    }
+
+    .learning-grid {
+        display: flex;
+        flex-direction: column;
+        margin: 0 3rem 4rem 3rem;
+    }
+
+    /* End of footer */
 }
-
-
-
-
 
 
 /* *********************** */
